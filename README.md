@@ -147,6 +147,8 @@ practitrack/
 
 ## 📌 Autor
 
+**DUTHAN JOAB PALMA BAUTISTA**
+
 Desarrollado como parte del sistema de gestión de prácticas preprofesionales.
 
 ---
